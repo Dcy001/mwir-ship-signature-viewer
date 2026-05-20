@@ -1,0 +1,27 @@
+{
+  "source_location_mode": "stern_centerline",
+  "advect_with_surface_current": true,
+  "foam": {
+    "initial_coverage_fraction": 0.32,
+    "decay_timescale_s": 140.0,
+    "diffusivity_m2_s": 0.1
+  },
+  "thermal_wake": {
+    "deltaT0_K": 1.2,
+    "decay_timescale_s": 240.0,
+    "diffusivity_m2_s": 0.14
+  },
+  "mixing_proxy": {
+    "source_strength": 1.0,
+    "decay_timescale_s": 180.0,
+    "diffusivity_m2_s": 0.12
+  },
+  "wake_length_reference_m": 85.0,
+  "initial_half_width_m": 3.8,
+  "kelvin_shoulder_gain": 0.22,
+  "stern_hotspot_gain": 0.28,
+  "notes": [
+    "Reduced-order frigate default at 10 km/h.",
+    "Use only after ship_frame_meta and surface_current_timeseries are enabled."
+  ]
+}

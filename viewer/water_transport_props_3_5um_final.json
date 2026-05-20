@@ -1,0 +1,11 @@
+{
+  "mixed_layer_depth_m": 2.5,
+  "air_path_attenuation_mode": "external_atmos_tau_preferred",
+  "reduced_order_underwater_decay_length_m": 2.0,
+  "thermal_diffusivity_effective_m2_s": 1.4e-07,
+  "subsurface_feedback_mode": "reduced_order_exponential",
+  "notes": [
+    "Viewer feedback only; not a replacement for coupled hydro-thermal simulation.",
+    "Keep sea-to-ship writeback disabled in quantitative mode unless explicitly isolated."
+  ]
+}

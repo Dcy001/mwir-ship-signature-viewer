@@ -1,0 +1,16 @@
+{
+  "model": "effective_gray_gas_viewer_calibrated_default",
+  "kappa_m_inv_short_stack": 0.35,
+  "kappa_m_inv_tall_stack": 0.18,
+  "temperature_reference_K": 700.0,
+  "tauT_s": 25.0,
+  "view_alpha_deg": 20.0,
+  "spread_deg_short": 8.0,
+  "spread_deg_tall": 6.0,
+  "rmax_m_short": 18.0,
+  "rmax_m_tall": 25.0,
+  "notes": [
+    "Aligned with current ship_viewer plume default settings.",
+    "Reduced-order effective MWIR attenuation, not line-by-line gas radiation."
+  ]
+}

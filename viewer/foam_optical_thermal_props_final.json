@@ -1,0 +1,11 @@
+{
+  "eps_water_3_5um_normal_incidence": 0.96,
+  "eps_foam_3_5um_normal_incidence": 0.985,
+  "foam_reduces_specular_glint": true,
+  "glint_suppression_factor_foam": 0.2,
+  "foam_coverage_to_emissivity_mode": "linear_mixing",
+  "notes": [
+    "Reduced-order 3-5 um sea/foam optical mixing for viewer quantitative mode.",
+    "Foam strongly suppresses quasi-specular glint and slightly raises effective emissivity."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "water_model": "rough_water_microfacet",
+  "foam_model": "coverage_mixing",
+  "default_glint_model": "cox_munk_plus_fresnel",
+  "fresnel_input_file": "water_nk_3_5um.csv",
+  "solar_input_file": "solar_spectral_irradiance.csv",
+  "notes": [
+    "Use wavelength-dependent n,k from water_nk_3_5um.csv.",
+    "Sea glint in quantitative mode must be driven by spectral solar irradiance, not fixed 0.035*Ebeam."
+  ]
+}
