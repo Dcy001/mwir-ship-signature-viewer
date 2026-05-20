@@ -40,10 +40,8 @@ restricted_data/
 !README.md
 !requirements.txt
 !.gitignore
-!FILE_MANIFEST.md
 !viewer/
 !viewer/**
 !software_test/
 !software_test/**
-!tests/
 !tests/**
